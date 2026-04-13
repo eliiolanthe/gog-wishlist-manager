@@ -1,0 +1,8 @@
+{
+  "appId": "com.e-paulin.gog-wishist-manager",
+  "productName": "GOG Wishlist Manager",
+  "files": ["dist-electron", "dist-react"],
+  "icon": "./icon.png",
+  "win": { "target": ["portable", "msi"] },
+  "linux": { "target": ["AppImage"], "category": "Utility" }
+}
